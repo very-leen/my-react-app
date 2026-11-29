@@ -115,13 +115,25 @@
 
 // export default App;
 
-/////////// useState() hook \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
-import MyComponent from "./MyComponent.jsx";
+/////////// useState() hook & onChange()\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+// import MyComponent from "./MyComponent.jsx";
+
+// function App() {
+//   return (
+//     <MyComponent />
+//   )
+// }
+
+// export default App;
+
+/////////// ColorPicker app \\\\\\\\\\\\\\\\\\\\
+
+import ColorPicker from "./ColorPicker";
 
 function App() {
   return (
-    <MyComponent />
+    <ColorPicker />
   )
 }
 
-export default App;
+export default App

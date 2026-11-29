@@ -43,7 +43,7 @@
 
 /**** styling for UserLogIn *****/
 
-.welcome-message {
+/* .welcome-message {
   background-color: greenyellow;
   color: white;
   padding: 10px;
@@ -57,10 +57,10 @@
   padding: 10px;
   border-radius: 5px;
   margin: 0;
-}
+} */
 
 /**** styling for List ****/
-.list-category {
+/* .list-category {
   font-size: 2.5em;
   font-weight: bold;
   text-align: center;
@@ -82,4 +82,45 @@
 .list-items li:hover {
   cursor: pointer;
   color: hsl(0, 0%, 25%);
+} */
+
+/******* Color Picker App *******/
+body {
+  font-family: Arial, sans-serif;
+}
+
+.color-picker-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2 {
+  margin-bottom: 50px;
+  font-size: 3rem;
+}
+
+.color-picker-display {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 5px solid hsl(0, 0%, 81%);
+  border-radius: 20px;
+  margin-bottom: 20px;
+  transition: 0.25s ease;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 10 px;
+}
+
+input[type="color"] {
+  width: 75px;
+  height: 50px;
+  padding: 5px;
+  border: 3px solid hsl(0, 0%, 81%);
+  border-radius: 10px;
 }

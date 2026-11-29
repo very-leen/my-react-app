@@ -42,4 +42,7 @@
 
 - Day 6: *onChange()*
         -MyComponent.jsx
-        -impelemented state with onChange() attribute for [input, textarea, select, radio]        
+        -impelemented state with onChange() attribute for [input, textarea, select, radio]
+
+- Day 7: *Color Picker App*
+        -ColorPicker.jsx
