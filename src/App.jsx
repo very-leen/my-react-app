@@ -128,12 +128,23 @@
 
 /////////// ColorPicker app \\\\\\\\\\\\\\\\\\\\
 
-import ColorPicker from "./ColorPicker";
+// import ColorPicker from "./ColorPicker";
+
+// function App() {
+//   return (
+//     <ColorPicker />
+//   )
+// }
+
+// export default App
+
+//////////// UPDATER FUNCTIONS \\\\\\\\\\\\\\\\\
+import CallbackState from "./CallbackState";
 
 function App() {
   return (
-    <ColorPicker />
+    <CallbackState />
   )
 }
 
-export default App
+export default App;

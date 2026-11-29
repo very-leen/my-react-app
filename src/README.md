@@ -46,3 +46,8 @@
 
 - Day 7: *Color Picker App*
         -ColorPicker.jsx
+
+       : *Updater/callback functions for setters/asynchrony*
+        -CallbackState.jsx
+        -demonstrates updating state variable using previous state in a callback function to allow for safe updates of the previous state instead of overwriting like when updating state variable directly, since React batches state updates for perfomance reasons hence use callback to update pending previous state.
+        -This is useful for multiple updates and asynchronous functions.
