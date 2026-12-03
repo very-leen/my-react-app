@@ -51,3 +51,17 @@
         -CallbackState.jsx
         -demonstrates updating state variable using previous state in a callback function to allow for safe updates of the previous state instead of overwriting like when updating state variable directly, since React batches state updates for perfomance reasons hence use callback to update pending previous state.
         -This is useful for multiple updates and asynchronous functions.
+
+- Day 8: *updating object in state*
+        -ObjectState.jsx
+        - access to values ={object.key} eg: <p> {car.year} </p>
+        - setter function: setCar({year: 2022}) ❌! Replaces entire object
+          hence to update: setCar({...car, year: 2022}) ✅ js replaces old key: value pair with the newest matching key with its value since object can't contain similar keys.
+       
+       : *updating arrays in state*
+        - ObjectState.jsx
+        - .map & .filter always take (element, index) pair as arguments. (_, i) '_' is a naming convention for saying ignore this element for instance when doing .map() and you only need the index.
+        - Decided to use querySelector to access input value but could have also used another useState() for input and implement its state within setter setFood.
+
+       : *updating array with objects*
+        - ObjectState.jsx

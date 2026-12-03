@@ -139,11 +139,47 @@
 // export default App
 
 //////////// UPDATER FUNCTIONS \\\\\\\\\\\\\\\\\
-import CallbackState from "./CallbackState";
+// import CallbackState from "./CallbackState";
+
+// function App() {
+//   return (
+//     <CallbackState />
+//   )
+// }
+
+// export default App;
+
+////////// updating object in state \\\\\\\\\\\\\
+
+// import ObjectState from "./ObjectState"
+
+// function App() {
+//   return (
+//     <ObjectState />
+//   )
+// }
+
+// export default App;
+
+//////// updating array in state \\\\\\\\\\\\\\\\
+
+// import ArrayState from "./ObjectState"
+
+// function App() {
+//   return (
+//     <ArrayState />
+//   )
+// }
+
+// export default App;
+
+//////// updating arrays with objects \\\\\\\\\\\\\\\\
+
+import ArrayWithObjects from "./ObjectState.jsx"
 
 function App() {
   return (
-    <CallbackState />
+    <ArrayWithObjects />
   )
 }
 
