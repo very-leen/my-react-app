@@ -101,3 +101,90 @@ function ArrayWithObjects() {
 }
 
 export default ArrayWithObjects;
+
+
+
+////////// scalable implementation with single state object and dynamic change handler \\\\\\\\\\\
+
+// import { useState } from 'react';
+
+// function ArrayWithObjects() {
+//     const [cars, setCars] = useState([]);
+    
+//     // 1. Single state object for all form fields
+//     const [car, setCar] = useState({
+//         year: new Date().getFullYear(),
+//         make: "",
+//         model: ""
+//     });
+
+//     // 2. Single dynamic change handler
+//     function handleChange(e) {
+//         const { name, value } = e.target;
+        
+//         setCar(prevCar => ({
+//             ...prevCar,
+//             [name]: value
+//         }));
+//     }
+
+//     // 3. Add car to the array and reset the text fields
+//     function handleAddCar() {
+//         // Prevent adding if make or model is empty
+//         if (car.make.trim() === "" || car.model.trim() === "") {
+//             alert("Please enter at least a make and model.");
+//             return;
+//         }
+
+//         // Add new car to the list
+//         setCars(prevCars => [...prevCars, car]);
+        
+//         // Reset the form (keep the year for convenience)
+//         setCar({
+//             year: new Date().getFullYear(),
+//             make: "",
+//             model: ""
+//         });
+//     }
+
+//     return (
+//         <div>
+//             <h2>List of cars</h2>
+//             <ul>
+//                 {cars.map((c, index) => (
+//                     <li key={index}>
+//                         <strong>{c.year} {c.make}</strong> {c.model}
+//                     </li>
+//                 ))}
+//             </ul>
+
+//             {/* 4. Inputs now use the name attribute to update the object */}
+//             <input 
+//                 type="number" 
+//                 name="year" 
+//                 value={car.year} 
+//                 onChange={handleChange} 
+//             /><br />
+            
+//             <input 
+//                 type="text" 
+//                 name="make" 
+//                 value={car.make} 
+//                 placeholder="Enter car make" 
+//                 onChange={handleChange} 
+//             /><br />
+            
+//             <input 
+//                 type="text" 
+//                 name="model" 
+//                 value={car.model} 
+//                 placeholder="Enter car model" 
+//                 onChange={handleChange} 
+//             /><br />
+            
+//             <button onClick={handleAddCar}>Add Car</button>
+//         </div>
+//     );
+// }
+
+// export default ArrayWithObjects;
